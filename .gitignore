@@ -31,3 +31,10 @@ build/
 
 ### VS Code ###
 .vscode/
+
+# Documentation files (for presentation purposes)
+/docs
+
+# Python cache
+__pycache__/
+*.pyc
