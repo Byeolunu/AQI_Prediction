@@ -1,9 +1,8 @@
-"""
-OpenAQ API utilities for fetching air quality data.
-"""
 import requests
+import os
 
-OPENAQ_API_KEY = "9b97877bfd4bcd4a608907bebcee7d59c882383b2b1a8c5ed1348364aa5c8a12"
+
+OPENAQ_API_KEY = os.getenv("API_KEY", "")
 REQUIRED_PARAMS = ["pm25", "o3", "no2", "co"]
 
 # EPA AQI Breakpoints for each pollutant (from official EPA table)
